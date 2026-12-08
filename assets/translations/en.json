@@ -1,0 +1,71 @@
+{
+  "app_title": "Notice 101",
+  "notices": {
+    "title": "Notices",
+    "mark_all_read": "Mark all read",
+    "unread_badge": "{} unread",
+    "new": "New",
+    "attachment": "Attachment",
+    "unread_semantics": "Unread notice",
+    "read_semantics": "Read notice",
+    "swipe_mark_read": "Mark read",
+    "swipe_mark_unread": "Mark unread"
+  },
+  "filters": {
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "category": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "time": {
+    "just_now": "Just now",
+    "minutes_ago": "{} min ago",
+    "hours_ago": "{} h ago",
+    "yesterday": "Yesterday"
+  },
+  "states": {
+    "empty_title": "No notices yet",
+    "empty_body": "New notices from your teachers will show up here.",
+    "caught_up_title": "You're all caught up",
+    "caught_up_body": "There are no unread notices right now.",
+    "category_empty_title": "Nothing here yet",
+    "category_empty_body": "There are no notices in this category.",
+    "error_title": "Couldn't load notices",
+    "error_body": "Please check your internet connection and try again.",
+    "retry": "Retry"
+  },
+  "feedback": {
+    "mark_read_failed": "Couldn't mark as read",
+    "mark_all_failed": "Couldn't mark all as read",
+    "toggle_failed": "Couldn't update the notice",
+    "refresh_failed": "Couldn't refresh. Showing saved notices.",
+    "marked_read": "Marked as read",
+    "marked_unread": "Marked as unread",
+    "all_marked_read": "All notices marked as read",
+    "undo": "Undo",
+    "retry": "Retry"
+  },
+  "settings": {
+    "language": "Language",
+    "switch_language": "বাংলা",
+    "theme": "Theme",
+    "theme_system": "System",
+    "theme_light": "Light",
+    "theme_dark": "Dark"
+  },
+  "debug": {
+    "title": "Debug switches",
+    "subtitle": "Each switch affects only the next call, then turns itself off.",
+    "fail_next_load": "Fail the next load",
+    "fail_next_save": "Fail the next save",
+    "empty_next_load": "Return an empty list on the next load",
+    "open": "Debug switches",
+    "reload_now": "Reload notices now"
+  }
+}

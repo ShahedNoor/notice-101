@@ -1,0 +1,71 @@
+{
+  "app_title": "নোটিশ ১০১",
+  "notices": {
+    "title": "নোটিশ",
+    "mark_all_read": "সব পড়া হয়েছে",
+    "unread_badge": "{}টি অপঠিত",
+    "new": "নতুন",
+    "attachment": "সংযুক্তি",
+    "unread_semantics": "অপঠিত নোটিশ",
+    "read_semantics": "পঠিত নোটিশ",
+    "swipe_mark_read": "পড়া হয়েছে",
+    "swipe_mark_unread": "অপঠিত করুন"
+  },
+  "filters": {
+    "all": "সব",
+    "unread": "অপঠিত",
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "category": {
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "time": {
+    "just_now": "এইমাত্র",
+    "minutes_ago": "{} মিনিট আগে",
+    "hours_ago": "{} ঘণ্টা আগে",
+    "yesterday": "গতকাল"
+  },
+  "states": {
+    "empty_title": "এখনও কোনো নোটিশ নেই",
+    "empty_body": "শিক্ষকদের নতুন নোটিশ এখানে দেখা যাবে।",
+    "caught_up_title": "আপনি সব পড়ে ফেলেছেন",
+    "caught_up_body": "এই মুহূর্তে কোনো অপঠিত নোটিশ নেই।",
+    "category_empty_title": "এখানে এখনও কিছু নেই",
+    "category_empty_body": "এই বিভাগে কোনো নোটিশ নেই।",
+    "error_title": "নোটিশ লোড করা যায়নি",
+    "error_body": "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
+    "retry": "আবার চেষ্টা করুন"
+  },
+  "feedback": {
+    "mark_read_failed": "পড়া হয়েছে চিহ্নিত করা যায়নি",
+    "mark_all_failed": "সবগুলো পড়া হয়েছে চিহ্নিত করা যায়নি",
+    "toggle_failed": "নোটিশটি আপডেট করা যায়নি",
+    "refresh_failed": "রিফ্রেশ করা যায়নি। সংরক্ষিত নোটিশ দেখানো হচ্ছে।",
+    "marked_read": "পড়া হয়েছে চিহ্নিত করা হলো",
+    "marked_unread": "অপঠিত চিহ্নিত করা হলো",
+    "all_marked_read": "সব নোটিশ পড়া হয়েছে চিহ্নিত করা হলো",
+    "undo": "ফিরিয়ে নিন",
+    "retry": "আবার চেষ্টা"
+  },
+  "settings": {
+    "language": "ভাষা",
+    "switch_language": "English",
+    "theme": "থিম",
+    "theme_system": "সিস্টেম",
+    "theme_light": "লাইট",
+    "theme_dark": "ডার্ক"
+  },
+  "debug": {
+    "title": "ডিবাগ সুইচ",
+    "subtitle": "প্রতিটি সুইচ শুধু পরের কলে কাজ করে, তারপর নিজে বন্ধ হয়ে যায়।",
+    "fail_next_load": "পরের লোড ব্যর্থ করুন",
+    "fail_next_save": "পরের সেভ ব্যর্থ করুন",
+    "empty_next_load": "পরের লোডে খালি তালিকা দিন",
+    "open": "ডিবাগ সুইচ",
+    "reload_now": "এখনই নোটিশ রিলোড করুন"
+  }
+}
