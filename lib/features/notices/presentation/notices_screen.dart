@@ -298,7 +298,7 @@ class _MoreMenu extends ConsumerWidget {
             checked: themeMode == mode,
             child: Text('settings.theme_${mode.name}'.tr()),
           ),
-        if (kDebugMode) ...[
+        if (!kReleaseMode) ...[
           const PopupMenuDivider(),
           PopupMenuItem(
             value: () => DebugSwitchesSheet.show(context),

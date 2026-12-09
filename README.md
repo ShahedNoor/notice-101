@@ -39,7 +39,7 @@ flutter test      # 14 tests
 | "You're all caught up" | Tap **Mark all read**, then the **Unread** chip. |
 
 Each debug switch affects only the **next** call and then turns itself off, so there
-are no random errors. The debug menu appears only in debug builds.
+are no random errors. The debug menu appears in debug and profile builds, not in release builds.
 
 ## Features
 

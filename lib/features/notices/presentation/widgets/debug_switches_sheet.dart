@@ -6,7 +6,7 @@ import '../../../../core/debug/debug_switches.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../notices_controller.dart';
 
-/// Debug-only sheet to make the next load or save fail once, or return an
+/// Debug/profile-only sheet to make the next load or save fail once, or return an
 /// empty list, to show the error, rollback and empty states.
 class DebugSwitchesSheet extends ConsumerWidget {
   const DebugSwitchesSheet({super.key});
