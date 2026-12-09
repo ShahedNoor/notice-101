@@ -7,6 +7,13 @@ Students see their notices, and unread ones stand out. Tapping a notice opens it
 place and marks it read straight away. If the save fails, the notice goes back to
 unread and a snackbar offers **Retry**.
 
+## Download
+
+Android APKs are on the [v1.0.0 release](https://github.com/ShahedNoor/notice-101/releases/tag/v1.0.0):
+
+- [`notice-101-v1.0.0.apk`](https://github.com/ShahedNoor/notice-101/releases/download/v1.0.0/notice-101-v1.0.0.apk): the release build.
+- [`notice-101-v1.0.0-debug-menu.apk`](https://github.com/ShahedNoor/notice-101/releases/download/v1.0.0/notice-101-v1.0.0-debug-menu.apk): a profile build with **⋮ → Debug switches**, to show the error, empty and save-failed states.
+
 ## How to run
 
 Requirements: the latest stable Flutter (built with Flutter 3.50 / Dart 3.14).
