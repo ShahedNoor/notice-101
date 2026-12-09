@@ -146,8 +146,19 @@ with a `ProviderScope` override.
 
 ## Screenshots and recording
 
-See `docs/screenshots/` (Notices, Notice opened, Save failed, Loading, Empty,
-Error, Bangla, Dark) and `docs/recording.mp4` (30 seconds).
+Screen recording (30 seconds): [`docs/recording.mp4`](docs/recording.mp4)
+
+| Loading | Notices | Notice opened |
+|---|---|---|
+| <img src="docs/screenshots/01-loading.png" width="240"> | <img src="docs/screenshots/02-list.png" width="240"> | <img src="docs/screenshots/03-opened.png" width="240"> |
+
+| Save failed (rolled back) | All caught up | Couldn't load |
+|---|---|---|
+| <img src="docs/screenshots/04-save-failed.png" width="240"> | <img src="docs/screenshots/05-caught-up.png" width="240"> | <img src="docs/screenshots/06-error.png" width="240"> |
+
+| No notices yet | Bangla | Light theme |
+|---|---|---|
+| <img src="docs/screenshots/07-empty.png" width="240"> | <img src="docs/screenshots/08-bangla.png" width="240"> | <img src="docs/screenshots/09-light.png" width="240"> |
 
 ## AI usage
 
